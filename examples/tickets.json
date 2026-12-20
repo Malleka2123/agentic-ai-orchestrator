@@ -1,0 +1,6 @@
+[
+  {"ticket":"T-101","message":"Where is my parcel?","events":["carrier_delay"]},
+  {"ticket":"T-102","message":"My payment appears twice.","events":["duplicate_charge"]},
+  {"ticket":"T-103","message":"Please check my invoice.","events":["duplicate_charge","refunded"]},
+  {"ticket":"T-104","message":"My parcel never arrived.","events":[]}
+]

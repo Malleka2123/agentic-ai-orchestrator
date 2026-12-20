@@ -1,0 +1,26 @@
+[
+  {
+    "ticket": "T-101",
+    "queue": "shipping",
+    "reason": "carrier_delay",
+    "draft": "Recorded signals: carrier_delay"
+  },
+  {
+    "ticket": "T-102",
+    "queue": "billing",
+    "reason": "duplicate_charge",
+    "draft": "Recorded signals: duplicate_charge"
+  },
+  {
+    "ticket": "T-103",
+    "queue": "review",
+    "reason": "Mixed or potentially resolved events",
+    "draft": null
+  },
+  {
+    "ticket": "T-104",
+    "queue": "review",
+    "reason": "No actionable event",
+    "draft": null
+  }
+]
